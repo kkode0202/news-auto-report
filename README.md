@@ -1,0 +1,1 @@
+# news-auto-report
